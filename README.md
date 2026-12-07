@@ -4,9 +4,9 @@ This Excel dashboard analyses country-level health service capacity and access s
 
 ## What I built
 
-- Cleaned country-level records and removed regional and global summary rows
+- Cleaned country level records and removed regional and global summary rows
 - Matched country codes with readable country names
-- Added year-over-year and 2000–2023 trend analysis
+- Added year over year and 2000–2023 trend analysis
 - Built an interactive region selector
 - Created KPI cards, rankings, charts, and Red/Amber/Green status indicators
 - Built a performance index using 70% latest score and 30% trend since 2013
