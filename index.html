@@ -756,6 +756,16 @@ blockquote {
 .in-progress { color: #126b98; background: var(--sky-soft); }
 .planned { color: #8a4b24; background: #fff5df; }
 .soon { color: #ad4f32; background: var(--coral-soft); }
+.completed { color: #176b4d; background: #e8f7ef; }
+
+.project-link {
+  display: inline-block;
+  margin-top: 18px;
+  color: var(--forest);
+  font-weight: 850;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
 
 .tag-row {
   display: flex;
@@ -1480,15 +1490,16 @@ dialog{max-width:min(95vw,1100px);max-height:95vh;border:0;border-radius:12px;pa
           <article class="project-card reveal delay-2">
             <div class="project-topline">
               <span class="project-icon">📊</span>
-              <span class="status soon">Coming Soon</span>
+              <span class="status completed">Completed</span>
             </div>
-            <h3>Business Data Insights Dashboard</h3>
+            <h3>Healthcare Service Capacity &amp; Access Dashboard</h3>
             <p>
-              A planned dashboard project to explore business data through clear charts, trends and practical questions. I want to practise presenting findings so that someone can understand what the data means and what to investigate next.
+              An Excel dashboard analysing health service capacity and access across 195 countries from 2000 to 2023. It includes KPI cards, trends, regional comparisons, country rankings and interactive filters to make the findings easier to explore.
             </p>
             <div class="tag-row">
-              <span>Python</span><span>SQL</span><span>Dashboard Design</span><span>Data Visualization</span>
+              <span>Excel</span><span>Data Cleaning</span><span>Dashboard Design</span><span>Data Visualization</span><span>Interactive Analysis</span>
             </div>
+            <a class="project-link" href="https://github.com/ruvarashe12/Ruvarashe_Pikinini_-portfolio/blob/main/healthcare-service-capacity-dashboard.xlsx" target="_blank" rel="noopener">View the dashboard workbook ↗</a>
           </article>
         </div>
       </div>
