@@ -1,33 +1,27 @@
-# Healthcare Service Capacity and Access Dashboard
+# Ruvarashe Pikinini Portfolio
 
-This Excel dashboard analyses country-level health service capacity and access scores for 195 countries between 2000 and 2023.
+This repository contains my personal data science and technology portfolio.
 
-## What I built
+The portfolio highlights:
 
-- Cleaned country level records and removed regional and global summary rows
-- Matched country codes with readable country names
-- Added year over year and 2000–2023 trend analysis
-- Built an interactive region selector
-- Created KPI cards, rankings, charts, and Red/Amber/Green status indicators
-- Built a performance index using 70% latest score and 30% trend since 2013
+- Data analysis and data storytelling
+- Python and SQL learning projects
+- Machine learning studies
+- Excel dashboards and practical visualisations
+- Programming, STEM tutoring, and community mentorship
 
-## Key insights
+## View the portfolio
 
-- 2023 global average: 68.9/100
-- Average change since 2000: +7.4 points
-- Africa: 43.3/100 in 2023, with a 10.0-point improvement since 2000
-- Europe: 89.4/100 in 2023, with a 3.0-point improvement since 2000
-- Lowest 2023 score: Chad, 10
-- Highest 2023 score: Russian Federation, 100
+[Open the live portfolio](https://ruvarashe12.github.io/Ruvarashe_Pikinini_-portfolio/)
 
-## Skills demonstrated
+## About me
 
-Excel data cleaning, formulas, lookups, conditional analysis, KPI design, interactive dashboard development, and data storytelling.
+I am building my career at the intersection of data, technology, and impact. I am studying Data Science and Machine Learning with ALX Africa and developing practical skills in Python, statistics, SQL, data analysis, and machine learning.
 
-## Data source
+Alongside my technical studies, I support education and youth development through programming, STEM tutoring, volunteer coordination, and mentorship.
 
-WHO Global Health Observatory indicator export for health service capacity and access.
+## Profiles
 
-## Dashboard file
-
-[Download the Excel dashboard](healthcare-service-capacity-dashboard.xlsx)
+- [GitHub](https://github.com/ruvarashe12)
+- [LinkedIn](https://www.linkedin.com/in/ruvarashe-pikinini-5438203a9)
+- [Kaggle](https://www.kaggle.com/ruvarashepikinini)
